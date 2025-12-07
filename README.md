@@ -157,5 +157,3 @@ O código deste projeto é livre para uso acadêmico e educacional.
 👨‍💻 Autor
 
 Adaptado e estruturado para uso em ensino, pesquisa e demonstrações de NLP aplicadas ao português.
-
-Deseja alguma dessas opções?
